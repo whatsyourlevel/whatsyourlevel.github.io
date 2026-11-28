@@ -42,7 +42,12 @@ const IMG = {
   "img/p29.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/f49a0d83-447d-4b06-9b99-23eacf4a8d89.jpg",
   "img/s29-1.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/5417adb1-86e7-4b04-ab3e-2801eae76d8a.jpg",
   "img/s29-2.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/e4c8245e-2ac1-4de8-bbfc-465cd9be2239.jpg",
-  "img/s29-3.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/38021615-8b4c-41ea-9ff3-274a8e5872c5.jpg"
+  "img/s29-3.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/38021615-8b4c-41ea-9ff3-274a8e5872c5.jpg",
+  "img/c30.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/f7b2b9d7-8763-4be7-8d37-d54fe1ab8fc6.jpg",
+  "img/p30.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/a859e254-ef04-4e2e-a31f-3481c0529efb.jpg",
+  "img/s30-1.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/23e5adc9-4946-47b9-852c-1192125c30b1.jpg",
+  "img/s30-2.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/f56aec62-4d20-4c16-975f-1628a62c08ec.jpg",
+  "img/s30-3.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/411359a4-e344-424b-a8e4-5c3c0081bf3b.jpg"
  };
 
 /* follower + reel view numbers shown in "The numbers" */
@@ -134,7 +139,16 @@ const Q = [
   rule:[['ok','Match your contrast: high gets black & white, low gets beige & gray'],['no','Hard black and white on a low-contrast face: the outfit wears you']],
   miss:['Testing under warm indoor lights. They hide your real contrast.','Using portrait mode or a beauty filter. It smooths the difference away.','Judging in color. Color distracts you; black and white shows only light and dark.'],
   bonus:'Somewhere in between? Mix one deep color with one soft one, like a navy coat over a gray knit.',
-  why:'Black and white strips away color, so you only see light and dark. Clothes look best when they repeat the contrast already in your face: strong for a high-contrast face, soft for a low one.'}
+  why:'Black and white strips away color, so you only see light and dark. Clothes look best when they repeat the contrast already in your face: strong for a high-contrast face, soft for a low one.'},
+ {id:'sleeve', lv:30, kw:'SLEEVE', t:['Check your','sleeve length'], name:'The 1-second cuff test', time:'1 sec', drop:'2026-12-03T09:00:00+09:00', ig:null, cover:'img/c30.jpg', photo:'img/p30.jpg',
+  strip:[['img/s30-1.jpg','Let your arms hang'],['img/s30-2.jpg','Find the shirt cuff'],['img/s30-3.jpg','Half an inch = perfect']],
+  goal:'Know in one second if your jacket sleeves are the right length.',
+  kit:[['A long-sleeve dress shirt',null,'Wear it under the jacket you want to check. The cuff is your ruler.'],['A tailor, if they are too long',null,'Shortening jacket sleeves is one of the quickest, cheapest alterations.']],
+  steps:['Put on a long-sleeve shirt and the jacket you want to check.','Stand up straight and let your arms hang down. Relax your shoulders.','Look at your wrist from the side, in a mirror or a quick photo.','You want to see about half an inch (1 to 1.5 cm) of shirt cuff below the jacket sleeve.','No cuff showing, or the sleeve reaches your thumb? It is too long. Take it to a tailor.'],
+  rule:[['ok','Half an inch of shirt cuff showing: sharp and tailored'],['no','Sleeve covering your thumb: the jacket looks a size too big']],
+  miss:['Checking with your arms bent or crossed. Let them hang straight.','Checking over a T-shirt. You need a shirt cuff to see the line.','Pushing the sleeves up instead of fixing them. They slide right back down.'],
+  bonus:'A tailor can fix sleeve length, but not shoulders. If the shoulders are too wide, it is the wrong size: go one size down.',
+  why:'A thin strip of cuff frames your hands and shows the jacket was made for you. When the sleeve swallows the cuff, even a good jacket looks borrowed.'}
 ];
 
 window.WYL = { IMG, Q, STATS };
