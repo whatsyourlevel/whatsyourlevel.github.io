@@ -310,7 +310,7 @@ footer .wrap{display:flex;gap:10px 24px;flex-wrap:wrap;justify-content:space-bet
 <script>
 {
 const UTM = id => 'utm_source=whatsyourlevel&utm_medium=social&utm_campaign=foxy_guides&utm_content=' + id;
-const linkFor = (ref, id) => ref.startsWith('http') ? ref + (ref.includes('?') ? '&' : '?') + UTM(id) : 'https://www.amazon.com/s?k=' + encodeURIComponent(ref);
+const linkFor = (ref, id) => ref.startsWith('http') ? ref + (ref.includes('?') ? '&' : '?') + UTM(id) : 'https://www.google.com/search?q=' + encodeURIComponent(ref);
 const reel = c => 'https://www.instagram.com/reel/' + c + '/';
 const { Q, STATS, IMG } = window.WYL;
 const im = p => (p && IMG[p]) || p;
@@ -339,7 +339,7 @@ function card(q, tag) {
   <div class="g-h"><h3>${esc(q.name)}</h3><span class="time">${esc(q.time)}</span></div>
   <p class="goal">${esc(q.goal)}</p>
   <div class="sub">WHAT YOU NEED</div>
-  <ul class="kit">${q.kit.map(([label, ref, why]) => ref ? `<li><a href="${linkFor(ref, q.id)}" target="_blank" rel="noopener"><div>${esc(label)}${why ? `<small>${esc(why)}</small>` : ''}</div><em>${ref.startsWith('http') ? 'Official site ↗' : 'Search ↗'}</em></a></li>` : `<li><a class="free" aria-disabled="true"><div>${esc(label)}</div></a></li>`).join('')}</ul>
+  <ul class="kit">${q.kit.map(([label, ref, why]) => ref ? `<li><a href="${linkFor(ref, q.id)}" target="_blank" rel="noopener"><div>${esc(label)}${why ? `<small>${esc(why)}</small>` : ''}</div><em>${ref.includes('yesstyle.com') ? 'YesStyle ↗' : ref.startsWith('http') ? 'Official site ↗' : 'Search ↗'}</em></a></li>` : `<li><a class="free" aria-disabled="true"><div>${esc(label)}</div></a></li>`).join('')}</ul>
   <div class="sub">STEPS</div>
   <ol>${q.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>
   ${q.strip ? `<div class="sub">FROM THE REEL</div><div class="strip">${q.strip.map(([src, cap]) => `<figure><img src="${im(src)}" alt="${esc(cap)}" width="270" height="480" loading="lazy"><figcaption>${esc(cap)}</figcaption></figure>`).join('')}</div>` : ''}
