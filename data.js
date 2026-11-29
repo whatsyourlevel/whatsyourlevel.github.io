@@ -51,7 +51,7 @@ const IMG = {
  };
 
 /* follower + reel view numbers shown in "The numbers" */
-const STATS = { asOf: '2026-11-28', followers: 399, reels: [['DgG9PVPzLKS', 21, 519], ['DgNLpGiTYrZ', 22, 2296], ['DgOYW2uonBv', 23, 1632], ['DgOo3-5Tuia', 24, 1303], ['DgQ60Cwj8pA', 25, 363]] };
+const STATS = { asOf: '2026-11-29', followers: 398, reels: [['DgG9PVPzLKS', 21, 520], ['DgNLpGiTYrZ', 22, 2379], ['DgOYW2uonBv', 23, 1679], ['DgOo3-5Tuia', 24, 1308], ['DgQ60Cwj8pA', 25, 1293], ['DgTfhutCHXn', 26, 227]] };
 
 /* quests, oldest first */
 const Q = [
@@ -104,7 +104,7 @@ const Q = [
   miss:['Applying to damp skin right after a shower: it works worse and can sting.','Applying right after shaving.','Thinking deodorant and antiperspirant are the same thing.'],
   bonus:'Want a scent too? Antiperspirant at night for sweat, then a little deodorant or body spray in the morning for smell.',
   why:'Your sweat glands are quiet at night, so the antiperspirant has hours to settle in and block sweat. Put it on in the morning and sweat washes it away before it can work. If your skin gets irritated, stop and ask a dermatologist.'},
- {id:'tongue', lv:26, kw:'TONGUE', t:['Sharp jawline','in photos'], name:'The side-photo trick', time:'5 sec', drop:'2026-11-29T09:00:00+09:00', ig:null, cover:'img/c26.jpg', photo:'img/p26.jpg',
+ {id:'tongue', lv:26, kw:'TONGUE', t:['Sharp jawline','in photos'], name:'The side-photo trick', time:'5 sec', drop:'2026-11-29T09:00:00+09:00', ig:reel('DgTfhutCHXn'), cover:'img/c26.jpg', photo:'img/p26.jpg',
   strip:[['img/s26-1.jpg','Mewing'],['img/s26-2.jpg','Tongue up'],['img/s26-3.jpg','Before and after']],
   goal:'Get a sharper jawline in photos without changing your face.',
   kit:[['Nothing. Just your tongue.',null,''],['UBeesize phone tripod with remote (optional)','UBeesize phone tripod with remote','For side shots when no one is around to take them.']],
