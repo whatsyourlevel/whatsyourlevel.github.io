@@ -47,7 +47,17 @@ const IMG = {
   "img/p30.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/a859e254-ef04-4e2e-a31f-3481c0529efb.jpg",
   "img/s30-1.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/23e5adc9-4946-47b9-852c-1192125c30b1.jpg",
   "img/s30-2.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/f56aec62-4d20-4c16-975f-1628a62c08ec.jpg",
-  "img/s30-3.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/411359a4-e344-424b-a8e4-5c3c0081bf3b.jpg"
+  "img/s30-3.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/411359a4-e344-424b-a8e4-5c3c0081bf3b.jpg",
+  "img/c31.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/5d63c60b-56b5-408d-be43-41837991e353.jpg",
+  "img/p31.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/48e462b4-278b-4c1f-88ff-9f47cb1ec3bb.jpg",
+  "img/s31-1.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/4ac48af0-ba97-4246-b347-afe565361f27.jpg",
+  "img/s31-2.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/30b94876-ed44-4a39-915f-ba8ed178a27a.jpg",
+  "img/s31-3.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/95aefd88-f27f-4b41-9727-1f3e7d057731.jpg",
+  "img/c32.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/24fde4f4-1cda-4a21-b913-7e79de8d5ec6.jpg",
+  "img/p32.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/8d1310e7-783a-409d-a11e-deae16e3154c.jpg",
+  "img/s32-1.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/85d62422-ca89-4b8b-a31e-8c2539cf8257.jpg",
+  "img/s32-2.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/b91bb82a-f735-44ca-bab7-6ef1b195ce59.jpg",
+  "img/s32-3.jpg": "https://d2ol7oe51mr4n9.cloudfront.net/user_398gTQGa4GMr7U58iASEJju7zf7/54f3a5ba-667c-4128-8513-4f15671d409d.jpg"
  };
 
 /* follower + reel view numbers shown in "The numbers" */
@@ -148,7 +158,25 @@ const Q = [
   rule:[['ok','Half an inch of shirt cuff showing: sharp and tailored'],['no','Sleeve covering your thumb: the jacket looks a size too big']],
   miss:['Checking with your arms bent or crossed. Let them hang straight.','Checking over a T-shirt. You need a shirt cuff to see the line.','Pushing the sleeves up instead of fixing them. They slide right back down.'],
   bonus:'A tailor can fix sleeve length, but not shoulders. If the shoulders are too wide, it is the wrong size: go one size down.',
-  why:'A thin strip of cuff frames your hands and shows the jacket was made for you. When the sleeve swallows the cuff, even a good jacket looks borrowed.'}
+  why:'A thin strip of cuff frames your hands and shows the jacket was made for you. When the sleeve swallows the cuff, even a good jacket looks borrowed.'},
+ {id:'collar', lv:31, kw:'COLLAR', t:['Check your','collar size'], name:'The 2-finger collar test', time:'10 sec', drop:'2026-12-04T09:00:00+09:00', ig:null, cover:'img/c31.jpg', photo:'img/p31.jpg',
+  strip:[['img/s31-1.jpg','Button the top button'],['img/s31-2.jpg','Slide in two fingers'],['img/s31-3.jpg','1 or 2 fingers = perfect']],
+  goal:'Know in ten seconds if a dress shirt’s collar is the right size.',
+  kit:[['The shirt you want to check',null,'Any dress shirt with a top button. Do this in the fitting room, before you buy.']],
+  steps:['Put the shirt on and button it all the way up, top button included.','Stand up straight and look ahead with your chin level.','Hold two fingers flat, side by side, and slide them between the collar and the front of your neck.','One or two fingers slide in without forcing: the collar fits.','Can’t fit even one? Try one size up. Room for three? Try one size down.'],
+  rule:[['ok','One or two fingers fit: snug but comfortable'],['no','Not even one finger fits: too tight, try one size up']],
+  miss:['Testing with the top button open. Button it, or the test tells you nothing.','Pushing your fingers in at an angle or stacked. Keep them flat and side by side.','Buying a collar that is already snug. Cotton can shrink a little in the wash, so it only gets tighter.'],
+  bonus:'Buying online? Measure around your neck where the collar sits with a soft tape, then add about half an inch (about 1 cm). That number is your collar size.',
+  why:'A collar that fits sits flat against your neck without pinching. Too tight and it squeezes and wrinkles; too loose and it gapes, especially under a tie. One to two fingers of room is the classic rule of thumb.'},
+ {id:'thumb', lv:32, kw:'THUMB', t:['Check your','shoe size'], name:'The thumb test', time:'10 sec', drop:'2026-12-05T09:00:00+09:00', ig:null, cover:'img/c32.jpg', photo:'img/p32.jpg',
+  strip:[['img/s32-1.jpg','Shoes on, stand up'],['img/s32-2.jpg','Thumb past your longest toe'],['img/s32-3.jpg','About a thumb = perfect']],
+  goal:'Know in ten seconds if a shoe is the right length before you buy it.',
+  kit:[['The shoes you want to check',null,'Wear the socks you will actually wear with them.'],['Your thumb',null,'Foot doctors recommend about half an inch (1.3 cm) of space. A thumb’s width is the quick way to eyeball it in the store.']],
+  steps:['Put both shoes on with the socks you plan to wear, and lace them up.','Stand up with your weight on both feet. Your feet get a little longer when you stand.','Find your longest toe. It is not always the big toe.','Press your thumb on top of the shoe, just past the tip of that toe.','About a thumb’s width of space is right. Toes touch the end? Try a size up. Room for two thumbs? Try a size down.'],
+  rule:[['ok','About a thumb’s width past your longest toe: room to walk'],['no','Toes touching the end: too short, try a size up']],
+  miss:['Checking while you sit. Stand up: your foot spreads and lengthens under your weight.','Only checking one foot. Most people have one foot a little bigger, so fit the bigger one.','Shopping first thing in the morning. Feet swell during the day, so try shoes on later in the day.'],
+  bonus:'This checks length only. Width matters too: the widest part of your foot should sit in the widest part of the shoe without pinching.',
+  why:'Your foot flattens and gets a little longer with every step, and it swells over the day. About half an inch of space keeps your toes off the front of the shoe. Much more than that and your foot slides around.'}
 ];
 
 window.WYL = { IMG, Q, STATS };
