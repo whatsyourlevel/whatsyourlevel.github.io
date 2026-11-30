@@ -51,7 +51,7 @@ const IMG = {
  };
 
 /* follower + reel view numbers shown in "The numbers" */
-const STATS = { asOf: '2026-11-29', followers: 398, reels: [['DgG9PVPzLKS', 21, 520], ['DgNLpGiTYrZ', 22, 2379], ['DgOYW2uonBv', 23, 1679], ['DgOo3-5Tuia', 24, 1308], ['DgQ60Cwj8pA', 25, 1293], ['DgTfhutCHXn', 26, 227]] };
+const STATS = { asOf: '2026-11-30', followers: 395, reels: [['DgG9PVPzLKS', 21, 524], ['DgNLpGiTYrZ', 22, 2456], ['DgOYW2uonBv', 23, 1690], ['DgOo3-5Tuia', 24, 1312], ['DgQ60Cwj8pA', 25, 1297], ['DgTfhutCHXn', 26, 287], ['DgWEaEVDfzw', 27, 78]] };
 
 /* quests, oldest first */
 const Q = [
@@ -113,7 +113,7 @@ const Q = [
   miss:['Tucking your chin down: instant double chin.','Clenching hard: your face looks tense.','A camera below your chin. Shoot from eye level or slightly above.'],
   bonus:'Forehead forward, chin slightly down. Push your face a little toward the lens, then tip your chin down a touch. Portrait photographers use this to tighten the line under the jaw.',
   why:'With your tongue up, the area under your chin tightens, and a side angle shows your jaw as one clean line. The camera sees the outline, so the outline is what you shape.'},
- {id:'scarf', lv:27, kw:'SCARF', t:['Style a scarf','4 ways'], name:'The 4-way scarf', time:'10 sec each', drop:'2026-11-30T09:00:00+09:00', ig:null, cover:'img/c27.jpg', photo:'img/p27.jpg',
+ {id:'scarf', lv:27, kw:'SCARF', t:['Style a scarf','4 ways'], name:'The 4-way scarf', time:'10 sec each', drop:'2026-11-30T09:00:00+09:00', ig:reel('DgWEaEVDfzw'), cover:'img/c27.jpg', photo:'img/p27.jpg',
   strip:[['img/s27-1.jpg','Loop it through'],['img/s27-2.jpg','Wrap it twice'],['img/s27-3.jpg','Make a hood']],
   goal:'Four ways to wear one scarf, from relaxed to sharp.',
   kit:[['A long knit scarf (about 70 in / 180 cm)','long knit scarf men','Long enough to wrap twice.']],
