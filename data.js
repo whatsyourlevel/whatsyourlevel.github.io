@@ -61,7 +61,7 @@ const IMG = {
  };
 
 /* follower + reel view numbers shown in "The numbers" */
-const STATS = { asOf: '2026-11-30', followers: 395, reels: [['DgG9PVPzLKS', 21, 524], ['DgNLpGiTYrZ', 22, 2456], ['DgOYW2uonBv', 23, 1690], ['DgOo3-5Tuia', 24, 1312], ['DgQ60Cwj8pA', 25, 1297], ['DgTfhutCHXn', 26, 287], ['DgWEaEVDfzw', 27, 78]] };
+const STATS = { asOf: '2026-12-01', followers: 394, reels: [['DgG9PVPzLKS', 21, 524], ['DgNLpGiTYrZ', 22, 2543], ['DgOYW2uonBv', 23, 1704], ['DgOo3-5Tuia', 24, 1331], ['DgQ60Cwj8pA', 25, 1297], ['DgTfhutCHXn', 26, 287], ['DgWEaEVDfzw', 27, 199], ['DgYpHHTn9w8', 28, 17]] };
 
 /* quests, oldest first */
 const Q = [
@@ -132,7 +132,7 @@ const Q = [
   miss:['A scarf too short to wrap twice.','Pulling it tight to your neck. Keep it loose and soft.','A bulky knit squeezed under a slim coat collar.'],
   bonus:'Match the scarf to your coat, not your outfit. A dark coat with a light grey or camel scarf always looks put together.',
   why:'Each style changes how much of your neck and chest the scarf covers, so one scarf takes you from relaxed to sharp.'},
- {id:'sun', lv:28, kw:'SUN', t:['Wear sunscreen','like a Korean guy'], name:'The no-grease sunscreen', time:'10 sec', drop:'2026-12-01T09:00:00+09:00', ig:null, cover:'img/c28.jpg', photo:'img/p28.jpg',
+ {id:'sun', lv:28, kw:'SUN', t:['Wear sunscreen','like a Korean guy'], name:'The no-grease sunscreen', time:'10 sec', drop:'2026-12-01T09:00:00+09:00', ig:reel('DgYpHHTn9w8'), cover:'img/c28.jpg', photo:'img/p28.jpg',
   strip:[['img/s28-1.jpg','Two finger lengths'],['img/s28-2.jpg','Dot it on, pat it in'],['img/s28-3.jpg','No cast, no shine']],
   goal:'Protect your skin every day with no white cast and no greasy shine.',
   kit:[['Beauty of Joseon Relief Sun: Rice + Probiotics SPF50+','https://www.yesstyle.com/en/info.html/pid.1137908658','A popular Korean sunscreen. Many people find it light, with no white cast.']],
